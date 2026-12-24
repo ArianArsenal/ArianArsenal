@@ -4,15 +4,15 @@
     <text x="28" y="40" font-size="17" font-weight="600" fill="#e6edf3">Top languages</text>
     <text x="28" y="68" font-size="13" fill="#8b949e">HTML</text>
     <rect x="130" y="59" width="285" height="8" rx="4" fill="#21262d"/>
-    <rect x="130" y="59" width="238.9" height="8" rx="4" fill="#e34c26"/>
-    <text x="467" y="68" font-size="13" fill="#e6edf3" text-anchor="end">84%</text>
+    <rect x="130" y="59" width="237.8" height="8" rx="4" fill="#e34c26"/>
+    <text x="467" y="68" font-size="13" fill="#e6edf3" text-anchor="end">83%</text>
     <text x="28" y="89" font-size="13" fill="#8b949e">Kotlin</text>
     <rect x="130" y="80" width="285" height="8" rx="4" fill="#21262d"/>
-    <rect x="130" y="80" width="15.3" height="8" rx="4" fill="#A97BFF"/>
+    <rect x="130" y="80" width="15.2" height="8" rx="4" fill="#A97BFF"/>
     <text x="467" y="89" font-size="13" fill="#e6edf3" text-anchor="end">5%</text>
     <text x="28" y="110" font-size="13" fill="#8b949e">TypeScript</text>
     <rect x="130" y="101" width="285" height="8" rx="4" fill="#21262d"/>
-    <rect x="130" y="101" width="13.1" height="8" rx="4" fill="#3178c6"/>
+    <rect x="130" y="101" width="13.2" height="8" rx="4" fill="#3178c6"/>
     <text x="467" y="110" font-size="13" fill="#e6edf3" text-anchor="end">5%</text>
     <text x="28" y="131" font-size="13" fill="#8b949e">Svelte</text>
     <rect x="130" y="122" width="285" height="8" rx="4" fill="#21262d"/>
